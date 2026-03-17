@@ -1,0 +1,20 @@
+# Terraform state (never commit)
+*.tfstate
+*.tfstate.*
+
+# Terraform working directory
+.terraform/
+
+# Terraform plan files (often contain sensitive diffs)
+*.tfplan
+
+# Terraform CLI local settings
+.terraformrc
+terraform.rc
+
+# Crash logs
+crash.log
+crash.*.log
+
+# OS / editor noise
+.DS_Store
